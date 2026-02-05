@@ -1,0 +1,13 @@
+let name = prompt("Enter your name:");
+let email = prompt("Enter your email:");
+let password = prompt("Enter your password:");
+
+if (!name) {
+  alert("Name is required");
+} else if (!email.includes("@")) {
+  alert("Valid email is required");
+} else if (password.length < 6) {
+  alert("Password must be at least 6 characters");
+} else {
+  alert("Form submitted successfully!");
+}
